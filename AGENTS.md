@@ -1,14 +1,9 @@
 # AGENTS.md
 
-## Status naming
+## Workspace contract
 
-Name work with one string everywhere (chat status title, session title, Notion
-Status Check Runs "Human Name"):
+Read [WORKSPACE_OPERATING_RULES.md](https://github.com/DaveHomeAssist/ops-hub/blob/main/90-governance/WORKSPACE_OPERATING_RULES.md) before project rules. Follow the machine access guide for host selection and access, and preserve project-specific instructions and applicable approval gates.
 
-`Project | 🚦 | Phase | Title → state, reason | MM-DD`
+## Session naming
 
-- 🚦: 🟢 complete and verified · 🟡 partial · 🔴 not started, blocked or failed · ⚪ unverifiable.
-  Add ⏳ scheduled, 🙋 awaiting Dave or 🚧 blocked to 🟡/🔴/⚪, never to 🟢.
-- Phase: Research, Design, Build, Audit or Scheduled. MM-DD: date of the latest light change.
-- Every light change gets a new name: a `RENAME:` line in chat and the Notion row updated.
-- Canonical source: https://github.com/DaveHomeAssist/skills/blob/master/status-naming.md
+Follow the canonical [Status Naming registry](https://github.com/DaveHomeAssist/skills/blob/master/status-naming.md), including its current format and exceptions. Preserve Dave's manual titles and protected orchestrator names. Status changes do not independently authorize renaming sessions or changing Notion records.
